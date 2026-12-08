@@ -1,0 +1,7 @@
+[
+  {"name": "LLM Inference Optimisation Lab", "shows": "Serving, quantisation, LoRA, cost per request", "week": 1, "repo": ""},
+  {"name": "Contract Intelligence Engine", "shows": "Clause-aware RAG, hybrid search, reranking, cited answers, AWS deployment", "week": 2, "repo": ""},
+  {"name": "LLM Evaluation and Red-Team Lab", "shows": "Golden dataset, LLM-as-judge, prompt-injection tests, CI report", "week": 3, "repo": ""},
+  {"name": "Autonomous Returns and Refunds Agent", "shows": "Human-approved agent actions, MCP tools, Bedrock AgentCore", "week": 4, "repo": ""},
+  {"name": "Real Business AI Operator", "shows": "Lead qualification and follow-up workflow with approval before actions", "week": 4, "repo": ""}
+]

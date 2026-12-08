@@ -1,0 +1,9 @@
+[
+  {"num": 1, "title": "Tokens and tokenization", "slug": "01-tokens"},
+  {"num": 2, "title": "Embeddings", "slug": "02-embeddings"},
+  {"num": 3, "title": "Attention (Q, K, V)", "slug": "03-attention"},
+  {"num": 4, "title": "Transformer block", "slug": "04-transformer-block"},
+  {"num": 5, "title": "Sampling, context window, KV cache", "slug": "05-sampling-kv-cache"},
+  {"num": 6, "title": "Quantisation and serving", "slug": "06-quantisation-serving"},
+  {"num": 7, "title": "LoRA and QLoRA", "slug": "07-lora-qlora"}
+]
