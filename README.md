@@ -4,7 +4,7 @@
 
 **A public, project-driven study log: from how transformers work to shipping evaluated, secured LLM systems on AWS.**
 
-30-day program · 8 December 2026 to 6 January 2027
+30-day program
 
 </div>
 
@@ -31,12 +31,12 @@ Each topic gets one note, written in my own words and linked to code I ran. Ever
 
 ## Curriculum
 
-| Week | Dates | Focus | Output |
-| --- | --- | --- | --- |
-| 1 | 8 to 14 Dec | How models work: tokens, embeddings, attention, transformer block, sampling, KV cache, quantisation, LoRA | LLM Inference Optimisation Lab |
-| 2 | 15 to 21 Dec | Production RAG: structured outputs, chunking, hybrid search, reranking, grounding, FastAPI, AWS deployment | Contract Intelligence Engine |
-| 3 | 22 to 28 Dec | Evaluation, observability, LLM security and AI safety, CI regression | LLM Evaluation and Red-Team Lab |
-| 4 | 29 Dec to 6 Jan | Agents and protocols: LangChain and LangGraph theory, AWS Strands and Bedrock AgentCore, Microsoft Agent Framework, MCP, system design | Refunds Agent and Business AI Operator |
+| Week | Focus | Output |
+| --- | --- | --- |
+| 1 | How models work: tokens, embeddings, attention, transformer block, sampling, KV cache, quantisation, LoRA | LLM Inference Optimisation Lab |
+| 2 | Production RAG: structured outputs, chunking, hybrid search, reranking, grounding, FastAPI, AWS deployment | Contract Intelligence Engine |
+| 3 | Evaluation, observability, LLM security and AI safety, CI regression | LLM Evaluation and Red-Team Lab |
+| 4 | Agents and protocols: LangChain and LangGraph theory, AWS Strands and Bedrock AgentCore, Microsoft Agent Framework, MCP, system design | Refunds Agent and Business AI Operator |
 
 Cross-cutting threads: context engineering, loop engineering, cost and latency, IAM and least privilege, and a weekly open-source contribution.
 
@@ -46,7 +46,7 @@ Every topic follows the same cycle.
 
 1. **Explain at three levels:** a plain story, the university-level mechanism, and the expert view (trade-offs, production failure modes, cost, safety).
 2. **Quiz:** pass mark is 7 out of 8. Below that, the weak concepts are re-studied and re-tested.
-3. **Write the note** using the template below.
+3. **Write a short note** (four sections) using the template below.
 4. **Recall:** self-questions the next morning, a spot test on earlier topics before each new one, and a mixed test every Sunday.
 5. **Build:** code is pushed the same day and linked from the note.
 
@@ -100,20 +100,19 @@ ai-engineering-notes/
 
 ## Note template
 
+Short on purpose: four sections, simple English, my own words.
+
 ```markdown
 ---
 status: in-progress   # in-progress or done
-quiz: 7/8            # leave empty until you take the quiz
+quiz:                 # for example 7/8, after the quiz
 ---
 # Topic N: Name
-Date:
 
-## 1. One line (explain it to a beginner)
-## 2. How it works (university level)
-## 3. Production and expert points
-## 4. My mistakes and confusions
-## 5. Questions for tomorrow's recall
-## 6. Code and proof (notebook link, my own numbers)
+## 1. What is it? (2 lines)
+## 2. How does it work? (4 to 5 lines)
+## 3. Where did I get confused?
+## 4. Proof (notebook link and my own numbers)
 ```
 
 ## Tech stack
