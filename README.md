@@ -72,7 +72,7 @@ Every project README includes an architecture diagram, a demo, measured evaluati
 
 | # | Topic | Note | Code | Quiz | Status |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Tokens and tokenization |  |  |  | Not started |
+| 1 | Tokens and tokenization | [`01-tokens.md`](01-tokens.md) |  |  | In progress |
 | 2 | Embeddings |  |  |  | Not started |
 | 3 | Attention (Q, K, V) |  |  |  | Not started |
 | 4 | Transformer block |  |  |  | Not started |
