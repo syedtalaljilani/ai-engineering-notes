@@ -21,7 +21,6 @@
 - [Note template](#note-template)
 - [Tech stack](#tech-stack)
 - [Principles](#principles)
-- [About](#about)
 
 ## Overview
 
@@ -125,9 +124,3 @@ Python · PyTorch · Hugging Face Transformers and PEFT · LangChain · LangGrap
 - **Honest about gaps:** unfinished topics are marked as such.
 - **Safety by default:** least-privilege access, human approval before irreversible actions, and a safety section in every project README.
 - **Reproducible:** each notebook runs from a clean environment with pinned dependencies.
-
-## About
-
-**Syed Talal Jilani**, AI engineer working with Python, LangGraph, RAG, FastAPI and PyTorch.
-
-Feedback and corrections on any note are welcome through GitHub issues.
